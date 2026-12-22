@@ -1,1 +1,2 @@
-Changed
+This is test_file.txt
+It contains nothing
